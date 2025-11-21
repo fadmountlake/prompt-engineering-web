@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panduan Prompt Engineering</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">PromptMastery.</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Apa itu?</a></li>
+        <li><a href="#techniques">Teknik</a></li>
+        <li><a href="#download" class="btn-nav">Download PDF</a></li>
+      </ul>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Kuasai Seni Berbicara dengan AI</h1>
+        <p>
+          Panduan lengkap memahami Prompt Engineering untuk hasilkan output AI
+          yang presisi dan kreatif.
+        </p>
+        <a href="#download" class="btn-primary">Dapatkan Materinya</a>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <h2>Apa itu Prompt Engineering?</h2>
+      <p>
+        Prompt Engineering adalah seni menyusun instruksi (input) untuk memandu
+        model AI (seperti ChatGPT, Gemini, atau Claude) agar menghasilkan
+        respons (output) yang paling optimal, relevan, dan akurat.
+      </p>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>🎯 Presisi</h3>
+          <p>Mendapatkan jawaban yang tepat sasaran tanpa bertele-tele.</p>
+        </div>
+        <div class="card">
+          <h3>⚡ Efisiensi</h3>
+          <p>Menghemat waktu editing dengan instruksi yang jelas sejak awal.</p>
+        </div>
+        <div class="card">
+          <h3>🎨 Kreativitas</h3>
+          <p>Membuka potensi kreatif AI yang tersembunyi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="techniques" class="bg-dark">
+      <div class="container">
+        <h2>Contoh Teknik Dasar</h2>
+        <div class="prompt-box">
+          <div class="prompt-header">
+            <span>Contoh: Few-Shot Prompting</span>
+            <button onclick="copyText()" id="copyBtn">Salin Prompt</button>
+          </div>
+          <div class="prompt-content" id="promptText">
+            Tugas: Klasifikasikan sentimen ulasan berikut. Ulasan: "Makanannya
+            enak tapi pelayanannya lambat." Sentimen: Netral Ulasan: "Sangat
+            buruk, tidak akan kembali lagi." Sentimen: Negatif Ulasan:
+            "Pengalaman terbaik seumur hidup saya!" Sentimen:
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="download-section">
+      <div class="container">
+        <h2>Download Materi Lengkap</h2>
+        <p>
+          Saya telah menyusun panduan mendalam dalam format PDF yang bisa Anda
+          pelajari secara offline.
+        </p>
+
+        <div class="download-box">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/337/337946.png"
+            alt="PDF Icon"
+            width="60"
+          />
+          <div class="file-info">
+            <h3>Mastering Prompt Engineering.pdf</h3>
+            <p>Format: PDF | Size: 2 MB</p>
+          </div>
+          <a
+            href="materi-prompt.pdf"
+            download="Panduan_Prompt_Engineering_Lengkap.pdf"
+            class="btn-download"
+          >
+            Unduh Sekarang ⬇
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Prompt Engineering Guide. Dibuat dengan ❤️.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
